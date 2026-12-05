@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "statstools"
-version = "0.2.0"
-description = "统一计算工具"
+version = "0.2.3"
+description = "为遗传学领域设计的生物信息学工具"
 authors = [
     {name = "caomh", email = "minghaocao@yeah.net"}
 ]
 license = {text = "MIT"}
-keywords = ["statistics", "tools", "calculation"]
+keywords = ["statistics", "tools", "calculation","genetics"]
 
 classifiers = [
     "Development Status :: 3 - Alpha",
