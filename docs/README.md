@@ -49,7 +49,7 @@ statstools show_parquet -h
 
 ## 祖先单倍型翻转流程
 
-* [f2trace_haplotype](f2trace_haplotype.md)  利用 SHAPEIT2 定相结果和系谱追溯 F2 每条单倍型的亲本来源与祖源谱系。
+* [f2trace_haplotype](f2trace_haplotype.md)  利用 SHAPEIT2 定相结果和系谱追溯 F2 继承的 F1 单倍型。
 * [f2window_divided](f2window_divided.md)  将逐 SNP 的 F2 祖源追溯结果聚合为连续基因组窗口。
 * [f2double_locus](f2double_locus.md)  为每个 F2 个体生成焦点窗口 A 与局部背景窗口 B 的有序组合。
 * [f2aggregation](f2aggregation.md)  将双窗口基因型组合与一个性状的观测值连接，并聚合原始与标准化表型统计量。

@@ -31,5 +31,5 @@ statstools trace_haplotype --haps chr10.haps --sample cohort.sample --output tra
 
 ## 注意事项
 
-* 这是 f2trace_haplotype 的旧版本。当前祖先单倍型翻转流程应优先使用 f2trace_haplotype。
+* 这是 f2trace_haplotype 的旧版本。复现 R 的 F2 到 F1 单倍型追溯时使用 f2trace_haplotype。
 * 旧版没有当前流程采用的完整 F1 到 F0 祖源方向校正。

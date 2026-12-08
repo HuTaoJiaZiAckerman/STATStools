@@ -6,7 +6,7 @@
 
 ## 输入要求
 
-输入 Parquet 必须包含 F2_ID、CHR、POS、PAT_HAP 和 MAT_HAP。PAT_HAP 预期为 5 或 6，MAT_HAP 预期为 11 或 12。
+输入 Parquet 必须包含 F2_ID、CHR、POS、PAT_HAP 和 MAT_HAP。PAT_HAP 预期为 5 或 6，MAT_HAP 预期为 11 或 12。转换固定把 5/11 解释为 LW、6/12 解释为 MIN。输入来自新版 f2trace_haplotype 时，先按亲本和染色体把 F1 列号重编码到这个祖源约定。
 
 ## 参数表
 
